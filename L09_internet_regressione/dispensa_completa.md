@@ -7,6 +7,7 @@
 - Caricare dati pubblicati online, direttamente dall'indirizzo web
 - Capire cosa rappresenta ogni riga di un dataset che non hai preparato tu
 - Leggere un CSV all'italiana (punto e virgola, virgola decimale)
+- Chiedere dati a un'API con una richiesta GET o POST e leggerne la risposta
 - Stimare una regressione lineare e leggerne i risultati principali
 
 ## Dati da internet
@@ -35,6 +36,38 @@ Vantaggio: rilanci il notebook e hai i dati aggiornati. Rischio: i dati cambiano
 Ogni dataset serio ha una **descrizione delle colonne** (codebook): unità di misura, fonte, definizioni. Leggila prima di usare i dati. E chiediti sempre: cosa rappresenta una riga? Un paese in un anno? O anche un continente, un gruppo di paesi, il mondo intero?
 
 Sono le stesse domande della L2, su dati che non hai preparato tu.
+
+## Le API: dati su richiesta
+
+Un'**API** è un sito fatto per essere interrogato da un programma invece che da una persona. Le chiedi un dato con una **richiesta**, e lei risponde.
+
+```
+https://api.frankfurter.dev   /v1/latest   ?from=EUR&to=USD
+        indirizzo              endpoint       parametri
+```
+
+- **GET** chiede un dato: i parametri stanno nell'indirizzo. È quello che fa il browser, e anche `read_csv(url)`.
+- **POST** manda dati da elaborare (un modulo, una domanda a Gemini): viaggiano nel corpo della richiesta, non nell'indirizzo.
+
+La risposta ha un **codice di stato** (`200` tutto bene, `404` indirizzo sbagliato, `429` troppe richieste) e un contenuto, quasi sempre in formato **JSON**: dizionari dentro dizionari.
+
+```python
+import requests
+
+r = requests.get("https://api.coinbase.com/v2/prices/BTC-EUR/spot", timeout=10)
+print(r.status_code)                       # 200
+prezzo = float(r.json()["data"]["amount"]) # il JSON arriva come testo: serve float()
+```
+
+Se l'API risponde con un CSV, come quella della Banca centrale europea, basta `read_csv` con i parametri nell'indirizzo:
+
+```python
+url = ("https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A"
+       "?format=csvdata&startPeriod=2025-01-01")
+cambio = pd.read_csv(url)
+```
+
+Molte API chiedono una **chiave** personale: è come una password, non va mai scritta in un notebook condiviso. Il codice delle demo è in fondo al notebook della lezione.
 
 ## Una regressione
 
@@ -76,7 +109,7 @@ In una regressione **log-log** il coefficiente è un'**elasticità**: di quanti 
 - R²: circa 0,73.
 - Osservazioni: 2.375, non 2.500. Le righe con fatturato o addetti mancanti sono escluse in silenzio.
 
-**Aggiungendo la spesa in R&S** il coefficiente degli addetti scende a circa 116 e le osservazioni a 2.255 (ora basta che manchi uno di tre valori). Parte dell'associazione attribuita agli addetti era legata alla spesa in R&S. Attenzione: i due modelli sono stimati su campioni diversi.
+**Aggiungendo la spesa in R&S (bonus B1)** il coefficiente degli addetti scende a circa 116 e le osservazioni a 2.255 (ora basta che manchi uno di tre valori). Parte dell'associazione attribuita agli addetti era legata alla spesa in R&S. Attenzione: i due modelli sono stimati su campioni diversi.
 
 **Associazione, non causa.** La regressione non dice che assumendo una persona un'impresa fattura 140 mila euro in più: dice che, tra imprese diverse, più addetti vanno insieme a più fatturato.
 
