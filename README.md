@@ -80,7 +80,7 @@ Per salvare il tuo lavoro: **File → Salva una copia in Drive**.
 
 **L9 — Dati da internet e una regressione.** Dati veri sulle emissioni di CO₂ e sul PIL di tutti i paesi, scaricati da Our World in Data. Una prima regressione, letta con attenzione: su quante osservazioni è stimata, e cosa non dice.
 
-**E10 — Esercitazione: automatizzare l'analisi delle recensioni.** Una domanda di marketing: cosa apprezzano e cosa criticano i clienti di quattro marche? Una funzione e un ciclo contano le parole in centinaia di recensioni; poi alcune si leggono, per capire cosa vogliono dire.
+**E10 — Esercitazione: automatizzare l'analisi delle recensioni.** Una domanda di marketing: cosa apprezzano e cosa criticano i clienti di quattro marche? Una funzione e un ciclo contano le parole in centinaia di recensioni; poi alcune si leggono, per capire cosa vogliono dire. Infine si prova un modello di *sentiment analysis* già addestrato e lo si confronta con il voto dei clienti.
 
 **L11 — Dal notebook allo script.** Un'analisi che deve essere rifatta va messa in uno script `.py`, che gira da zero. Si impara anche a leggere, e a correggere, il codice scritto da Gemini. Si assegna il mini-progetto.
 
