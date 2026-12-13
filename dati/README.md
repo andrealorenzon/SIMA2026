@@ -81,3 +81,14 @@ Un esperimento online: a ogni partecipante è stato mostrato, **a caso**, un ann
 | `attenzione_ok` | `False` se il partecipante ha sbagliato la domanda di controllo dell'attenzione: le sue risposte non sono affidabili |
 | `intenzione_acquisto` | da 1 (sicuramente no) a 7 (sicuramente sì) |
 
+## recensioni_sfida.xlsx
+
+40 recensioni scritte apposta per la sfida sul sarcasmo dell'E10: 16 sono sarcastiche. Le recensioni sincere usano spesso le stesse parole di quelle sarcastiche.
+
+| Colonna | Descrizione |
+|---|---|
+| `marca` | la marca recensita |
+| `voto` | da 1 a 5 |
+| `testo` | il testo della recensione |
+| `sarcastica` | `sì` se la recensione è sarcastica |
+
