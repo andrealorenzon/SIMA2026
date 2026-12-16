@@ -58,7 +58,7 @@ Per salvare il tuo lavoro: **File → Salva una copia in Drive**.
 | 5 | L9 | Dati da internet e una regressione | [dispensa](lezioni/L09_internet_regressione/dispensa.md) · slide [pdf](lezioni/L09_internet_regressione/slide.pdf) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrealorenzon/SIMA2026/blob/main/lezioni/L09_internet_regressione/L09_task.ipynb) · [soluzioni](https://github.com/andrealorenzon/SIMA2026/tree/soluzioni/L09_internet_regressione) |
 | 6 | E10 | Esercitazione: automatizzare l'analisi delle recensioni | slide [pdf](esercitazioni/E10_automazione/slide.pdf) / [pptx](esercitazioni/E10_automazione/slide.pptx) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrealorenzon/SIMA2026/blob/main/esercitazioni/E10_automazione/E10_task.ipynb) · [soluzioni](https://github.com/andrealorenzon/SIMA2026/tree/soluzioni/E10_automazione) |
 | 6 | L11 | Dal notebook allo script `.py` | [dispensa](lezioni/L11_script/dispensa.md) · slide [pdf](lezioni/L11_script/slide.pdf) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrealorenzon/SIMA2026/blob/main/lezioni/L11_script/L11_task.ipynb) · [soluzioni](https://github.com/andrealorenzon/SIMA2026/tree/soluzioni/L11_script) |
-| gennaio | E12 | Mini-progetto finale: lavoro a casa in gruppi da 3, poi la presentazione | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrealorenzon/SIMA2026/blob/main/esercitazioni/E12_progetto/E12_task.ipynb) · [soluzioni](https://github.com/andrealorenzon/SIMA2026/tree/soluzioni/E12_progetto) |
+| gennaio | E12 | Mini-progetto finale: lavoro individuale a casa, poi la presentazione | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrealorenzon/SIMA2026/blob/main/esercitazioni/E12_progetto/E12_task.ipynb) · [soluzioni](https://github.com/andrealorenzon/SIMA2026/tree/soluzioni/E12_progetto) |
 
 ## In cosa consiste ogni incontro
 
@@ -84,7 +84,7 @@ Per salvare il tuo lavoro: **File → Salva una copia in Drive**.
 
 **L11 — Dal notebook allo script.** Un'analisi che deve essere rifatta va messa in uno script `.py`, che gira da zero. Si impara anche a leggere, e a correggere, il codice scritto da Gemini. Si assegna il mini-progetto.
 
-**E12 — Mini-progetto finale.** Un lavoro a casa, in gruppi da 3: una domanda, dei dati, un'analisi verificata, un grafico e uno script. Le tracce sono di management (innovazione, ESG) e di marketing (recensioni, un esperimento sui messaggi pubblicitari), oppure una domanda vostra. All'ultimo incontro ogni gruppo presenta il suo lavoro.
+**E12 — Mini-progetto finale.** Un lavoro individuale, a casa: una domanda, dei dati, un'analisi verificata, un grafico e uno script. Le tracce sono di management (innovazione, ESG) e di marketing (recensioni, un esperimento sui messaggi pubblicitari), oppure una domanda vostra. All'ultimo incontro ogni gruppo presenta il suo lavoro.
 
 ## Dati
 
